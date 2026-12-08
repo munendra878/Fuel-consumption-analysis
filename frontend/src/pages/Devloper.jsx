@@ -54,7 +54,7 @@ export default function Developer() {
             {/* SOCIAL LINKS */}
             <div className="flex justify-center md:justify-start gap-4 mt-6">
             <a
-  href="https://portfolio-munendra.infinityfree.me/"
+  href="https://my-portfolio-mun.vercel.app/"
   target="_blank"
   rel="noreferrer"
   title="My Portfolio"
